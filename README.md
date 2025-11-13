@@ -133,6 +133,8 @@ Hi there! ❤️ I built multiple profitable products in public and also maintai
 | 🎥 | [inReels.ai](https://www.inreels.ai/?utm_source=tonybf) | Create videos in seconds using AI. Turn text, PDFs, or images into videos. Repurpose content for YouTube, TikTok, Reels, and more. | **50% OFF Yearly Plans** with code **BLACKFRIDAY2025** |
 | 💈 | [Cuts AI - Hairstyle Try On Men](https://apps.apple.com/app/apple-store/id6753205043) | The easiest way to try instant men’s haircuts and colors with a quick selfie. | **50% OFF** first week with code **BLACKFRIDAY** |
 | 🏡 | [Gardenly - AI Garden Design](https://apps.apple.com/app/apple-store/id6747178697) | Transform your garden instantly from one photo with AI-generated, photorealistic garden designs. | **50% OFF** first week with code **BLACKFRIDAY** |
+| 📸 | [Headshotly.ai](https://headshotly.ai) | Turn your selfie into 4K AI headshot & YouTube thumbnail - without photoshoot. Create professional headshots, thumbnails, and social media photos in minutes. | **56% OFF** all packages |
+| 🎨 | [Vosu.ai](https://vosu.ai) | AI-powered creative tools for content creators and professionals. | Check website for Black Friday deals |
 
 ⬆️ | [Go to Top](#table-of-contents)
 
